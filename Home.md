@@ -7,15 +7,15 @@ Permissions:
 
 Staffcore:
 
-punish.trainee/n
-punish.mod/n
-punish.use/n
-staffcore.use/n
-staffcore.reports.use
-report.use - for players
-staffcore.notes
-staffcore.srtp
-core.freeze
-core.freeze.exempt
-staffcore.staffchat
+punish.trainee`<br>`
+punish.mod`<br>`
+punish.use`<br>`
+staffcore.use`<br>`
+staffcore.reports.use`<br>`
+report.use - for players`<br>`
+staffcore.notes`<br>`
+staffcore.srtp`<br>`
+core.freeze`<br>`
+core.freeze.exempt`<br>`
+staffcore.staffchat`<br>`
 
