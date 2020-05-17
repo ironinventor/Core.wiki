@@ -21,3 +21,4 @@ staffcore.staffchat`<br>`
 staffcore.about
 staffcorechat.toggle
 staffcore.reload
+staffcore.report.notify
