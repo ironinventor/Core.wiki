@@ -18,4 +18,6 @@ staffcore.srtp`<br>`
 core.freeze`<br>`
 core.freeze.exempt`<br>`
 staffcore.staffchat`<br>`
-
+staffcore.about
+staffcorechat.toggle
+staffcore.reload
